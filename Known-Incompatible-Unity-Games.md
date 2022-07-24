@@ -1,2 +1,2 @@
-- Rimworld by Ludeon Studios
-- Valheim by IronGate
+- **Rimworld** by Ludeon Studios
+- **Valheim** by IronGate
